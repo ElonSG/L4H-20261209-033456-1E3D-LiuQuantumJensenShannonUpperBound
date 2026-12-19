@@ -1,3 +1,4 @@
+import Target
 import Normalize
 
 open scoped ComplexOrder MatrixOrder Kronecker
