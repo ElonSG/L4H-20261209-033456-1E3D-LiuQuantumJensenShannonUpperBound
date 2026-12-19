@@ -1,5 +1,5 @@
 import Target
-import Normalize
+import LiuProof
 
 open scoped ComplexOrder MatrixOrder Kronecker
 open Matrix
